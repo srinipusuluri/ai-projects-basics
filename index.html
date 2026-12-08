@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Sunday — Projects Basics Hub</title>
+<meta name="description" content="One place for all AI Sunday beginner project portals: Python, TypeScript, AI/ML/LLM and Claude.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='85'%3E%F0%9F%9A%80%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#f7f8fc; --card:#ffffff; --text:#151a2d; --muted:#5b6380; --line:#e3e6f0;
+    --accent:#5b5bf0; --accent2:#00a3a3; --shadow:0 8px 24px rgba(20,25,60,.08);
+  }
+  [data-theme="dark"]{
+    --bg:#0e1120; --card:#171b2e; --text:#eef0fa; --muted:#a3aac6; --line:#2a3050;
+    --accent:#8c8cff; --accent2:#39d0d0; --shadow:0 8px 24px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+  .wrap{max-width:1080px;margin:0 auto;padding:28px 20px 56px}
+  .top{display:flex;justify-content:space-between;align-items:center;font-size:.85rem;letter-spacing:.08em;color:var(--muted);font-weight:600}
+  button.theme{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer;font:inherit;letter-spacing:0}
+  .hero{padding:48px 0 32px}
+  .tag{display:inline-block;padding:6px 12px;border-radius:999px;background:color-mix(in srgb,var(--accent) 12%,transparent);color:var(--accent);font-weight:600;font-size:.85rem}
+  h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin:16px 0 12px}
+  .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{font-size:1.1rem;color:var(--muted);max-width:720px;margin:0}
+  .stats{display:flex;gap:14px;flex-wrap:wrap;margin-top:24px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 18px;min-width:120px;box-shadow:var(--shadow)}
+  .stat b{font-size:1.4rem}
+  .stat span{color:var(--muted);font-size:.9rem}
+  h2{font-size:1.3rem;margin:36px 0 16px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:10px;transition:transform .15s ease}
+  .card:hover{transform:translateY(-3px)}
+  .step{font-size:.78rem;font-weight:700;letter-spacing:.08em;color:var(--accent)}
+  .icon{font-size:2rem}
+  .card h3{margin:0;font-size:1.15rem}
+  .card p{margin:0;color:var(--muted);font-size:.95rem;flex:1}
+  .chips{display:flex;flex-wrap:wrap;gap:6px}
+  .chip{font-size:.75rem;border:1px solid var(--line);border-radius:999px;padding:3px 9px;color:var(--muted)}
+  .actions{display:flex;gap:8px;margin-top:6px}
+  .btn{flex:1;text-align:center;text-decoration:none;font-weight:600;font-size:.9rem;padding:10px 12px;border-radius:10px}
+  .btn.primary{background:var(--accent);color:#fff}
+  .btn.ghost{border:1px solid var(--line);color:var(--text)}
+  .btn:focus-visible,button.theme:focus-visible{outline:3px solid var(--accent2);outline-offset:2px}
+  .path{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;box-shadow:var(--shadow)}
+  .path ol{margin:0;padding-left:20px}
+  .path li{margin:6px 0}
+  footer{margin-top:44px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+  footer a{color:var(--accent);text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <span>AI SUNDAY • PROJECTS BASICS</span>
+    <button class="theme" id="theme" type="button" aria-label="Toggle light and dark theme">☀ / ☾ Theme</button>
+  </div>
+
+  <section class="hero">
+    <span class="tag">No experience required • Learn by building</span>
+    <h1>One hub for every <span class="grad">AI Sunday</span> project portal</h1>
+    <p class="lead">Four beginner-friendly portals, each with 25 small, hands-on projects. Start with Python basics, add TypeScript, explore AI/ML/LLMs, then learn to build with Claude.</p>
+    <div class="stats">
+      <div class="stat"><b>4</b><br><span>Portals</span></div>
+      <div class="stat"><b>100</b><br><span>Projects</span></div>
+      <div class="stat"><b>Free</b><br><span>Open in any browser</span></div>
+    </div>
+  </section>
+
+  <h2>Pick a portal</h2>
+  <div class="grid">
+    <article class="card">
+      <div class="step">STEP 1</div>
+      <div class="icon">🐍</div>
+      <h3>Python Basics</h3>
+      <p>25 beginner Python projects. Read what each program does, then run, change and re-run the code right in your browser.</p>
+      <div class="chips"><span class="chip">Python</span><span class="chip">In-browser runner</span><span class="chip">25 projects</span></div>
+      <div class="actions">
+        <a class="btn primary" href="https://srinipusuluri.github.io/ai-python-projects-basics/">Open portal</a>
+        <a class="btn ghost" href="https://github.com/srinipusuluri/ai-python-projects-basics">Repo</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="step">STEP 2</div>
+      <div class="icon">🟦</div>
+      <h3>TypeScript Basics</h3>
+      <p>25 hands-on TypeScript projects. Understand types, build real apps, and try each one in the editor or official playground.</p>
+      <div class="chips"><span class="chip">TypeScript</span><span class="chip">Playground</span><span class="chip">25 projects</span></div>
+      <div class="actions">
+        <a class="btn primary" href="https://srinipusuluri.github.io/ai-typescript-projects-basics/">Open portal</a>
+        <a class="btn ghost" href="https://github.com/srinipusuluri/ai-typescript-projects-basics">Repo</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="step">STEP 3</div>
+      <div class="icon">🧠</div>
+      <h3>AI, ML &amp; LLM Basics</h3>
+      <p>25 tiny steps into AI: five Python projects each in ML, neural networks, deep learning, NLP and LLMs, ready for Colab or VS Code.</p>
+      <div class="chips"><span class="chip">ML · NN · DL</span><span class="chip">NLP · LLM</span><span class="chip">25 projects</span></div>
+      <div class="actions">
+        <a class="btn primary" href="https://srinipusuluri.github.io/ai-ml-llm-projects-basics/">Open portal</a>
+        <a class="btn ghost" href="https://github.com/srinipusuluri/ai-ml-llm-projects-basics">Repo</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="step">STEP 4</div>
+      <div class="icon">🤖</div>
+      <h3>Claude Basics</h3>
+      <p>25 mini projects across 7 Claude experiences: Chat, Code, Artifacts, Scheduled Tasks, Projects, Plugins and Design.</p>
+      <div class="chips"><span class="chip">Claude</span><span class="chip">Prompts + guides</span><span class="chip">25 projects</span></div>
+      <div class="actions">
+        <a class="btn primary" href="https://srinipusuluri.github.io/ai-claude-projects-basics/">Open portal</a>
+        <a class="btn ghost" href="https://github.com/srinipusuluri/ai-claude-projects-basics">Repo</a>
+      </div>
+    </article>
+  </div>
+
+  <h2>Suggested learning path</h2>
+  <div class="path">
+    <ol>
+      <li><b>Python Basics:</b> learn to read, run and change code.</li>
+      <li><b>TypeScript Basics:</b> add types and build small web-style apps.</li>
+      <li><b>AI, ML &amp; LLM Basics:</b> see how machines learn from data and text.</li>
+      <li><b>Claude Basics:</b> use an AI assistant to plan, code and build.</li>
+    </ol>
+  </div>
+
+  <footer>
+    <span>Created by <b>Srini Pusuluri</b> for AI Sunday</span>
+    <span><a href="https://github.com/srinipusuluri">GitHub</a> · <a href="https://www.linkedin.com/in/pusulurisrinivasa">LinkedIn</a></span>
+  </footer>
+</div>
+<script>
+  const root=document.documentElement;
+  const btn=document.getElementById('theme');
+  let saved=null;
+  try{saved=localStorage.getItem('aiSundayHubTheme');}catch(e){}
+  const prefersDark=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;
+  root.setAttribute('data-theme',saved||(prefersDark?'dark':'light'));
+  btn.addEventListener('click',()=>{
+    const next=root.getAttribute('data-theme')==='dark'?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('aiSundayHubTheme',next);}catch(e){}
+  });
+</script>
+</body>
+</html>
