@@ -49,6 +49,21 @@
   .path li{margin:6px 0}
   footer{margin-top:44px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   footer a{color:var(--accent);text-decoration:none}
+  .all-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+  .search{flex:1;max-width:320px;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit}
+  .search:focus-visible{outline:3px solid var(--accent2);outline-offset:2px}
+  .plist{display:grid;gap:14px;margin-top:14px}
+  .plist details{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 22px;box-shadow:var(--shadow)}
+  .plist summary{cursor:pointer;font-weight:700;display:flex;justify-content:space-between;gap:10px;list-style:none}
+  .plist summary::-webkit-details-marker{display:none}
+  .plist summary .count{color:var(--muted);font-weight:500;font-size:.9rem}
+  .plist ol{margin:14px 0 4px;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}
+  .plist li{display:flex;gap:10px;align-items:baseline;padding:8px 10px;border:1px solid var(--line);border-radius:10px;font-size:.92rem}
+  .plist li .n{font-weight:700;color:var(--accent);min-width:2.2em;font-variant-numeric:tabular-nums}
+  .plist li small{display:block;color:var(--muted);font-size:.75rem}
+  .plist .open{display:inline-block;margin-top:10px;color:var(--accent);font-weight:600;text-decoration:none;font-size:.9rem}
+  .empty{color:var(--muted);margin-top:12px}
+  .plist [hidden],.plist[hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -130,12 +145,151 @@
     </ol>
   </div>
 
+  <h2 id="all-projects">All 100 projects</h2>
+  <div class="all-head">
+    <p class="lead" style="font-size:1rem">Every project in every portal, numbered in course order.</p>
+    <input class="search" id="psearch" type="search" placeholder="Search projects…" aria-label="Search all 100 projects">
+  </div>
+  <div class="plist" id="plist">
+    <details open>
+      <summary><span>Step 1 · 🐍 Python Basics</span><span class="count">Projects 1–25</span></summary>
+      <ol>
+        <li><span class="n">1</span><span>QR Code Generator</span></li>
+        <li><span class="n">2</span><span>Password Generator</span></li>
+        <li><span class="n">3</span><span>Calculator</span></li>
+        <li><span class="n">4</span><span>Stopwatch</span></li>
+        <li><span class="n">5</span><span>Text to Speech</span></li>
+        <li><span class="n">6</span><span>Speech to Text</span></li>
+        <li><span class="n">7</span><span>Random Color Generator</span></li>
+        <li><span class="n">8</span><span>Dice Simulator</span></li>
+        <li><span class="n">9</span><span>Number Guessing Game</span></li>
+        <li><span class="n">10</span><span>Rock Paper Scissors</span></li>
+        <li><span class="n">11</span><span>Expense Tracker</span></li>
+        <li><span class="n">12</span><span>To-Do List</span></li>
+        <li><span class="n">13</span><span>PDF Merger</span></li>
+        <li><span class="n">14</span><span>Image Resizer</span></li>
+        <li><span class="n">15</span><span>CSV Visualizer</span></li>
+        <li><span class="n">16</span><span>Weather Application</span></li>
+        <li><span class="n">17</span><span>Currency Converter</span></li>
+        <li><span class="n">18</span><span>Birthday Countdown</span></li>
+        <li><span class="n">19</span><span>Typing Speed Test</span></li>
+        <li><span class="n">20</span><span>Email Validator</span></li>
+        <li><span class="n">21</span><span>File Organizer</span></li>
+        <li><span class="n">22</span><span>Barcode Generator</span></li>
+        <li><span class="n">23</span><span>Contact Book</span></li>
+        <li><span class="n">24</span><span>Flashcard Quiz</span></li>
+        <li><span class="n">25</span><span>Website Data Extractor</span></li>
+      </ol>
+      <a class="open" href="https://srinipusuluri.github.io/ai-python-projects-basics/">Open the Python Basics portal →</a>
+    </details>
+    <details open>
+      <summary><span>Step 2 · 🟦 TypeScript Basics</span><span class="count">Projects 26–50</span></summary>
+      <ol>
+        <li><span class="n">26</span><span>To-Do List App</span></li>
+        <li><span class="n">27</span><span>Calculator App</span></li>
+        <li><span class="n">28</span><span>Quiz App</span></li>
+        <li><span class="n">29</span><span>Weather App (API)</span></li>
+        <li><span class="n">30</span><span>Country Info Explorer</span></li>
+        <li><span class="n">31</span><span>Movie Search App</span></li>
+        <li><span class="n">32</span><span>Book Library Manager</span></li>
+        <li><span class="n">33</span><span>Expense Tracker</span></li>
+        <li><span class="n">34</span><span>Notes App (LocalStorage)</span></li>
+        <li><span class="n">35</span><span>Countdown Timer</span></li>
+        <li><span class="n">36</span><span>Digital Clock</span></li>
+        <li><span class="n">37</span><span>Text Analyzer</span></li>
+        <li><span class="n">38</span><span>JSON Data Viewer</span></li>
+        <li><span class="n">39</span><span>API Data Table</span></li>
+        <li><span class="n">40</span><span>Form Validation App</span></li>
+        <li><span class="n">41</span><span>Student Record Manager</span></li>
+        <li><span class="n">42</span><span>Shopping Cart (E-commerce)</span></li>
+        <li><span class="n">43</span><span>Currency Converter (API)</span></li>
+        <li><span class="n">44</span><span>Image Gallery</span></li>
+        <li><span class="n">45</span><span>Drag &amp; Drop Task Board</span></li>
+        <li><span class="n">46</span><span>Unit Converter</span></li>
+        <li><span class="n">47</span><span>Simple Blog (CRUD)</span></li>
+        <li><span class="n">48</span><span>REST API CRUD App</span></li>
+        <li><span class="n">49</span><span>Mini Chat App (Local)</span></li>
+        <li><span class="n">50</span><span>Personal Portfolio Website</span></li>
+      </ol>
+      <a class="open" href="https://srinipusuluri.github.io/ai-typescript-projects-basics/">Open the TypeScript Basics portal →</a>
+    </details>
+    <details open>
+      <summary><span>Step 3 · 🧠 AI, ML &amp; LLM Basics</span><span class="count">Projects 51–75</span></summary>
+      <ol>
+        <li><span class="n">51</span><span>House Price Prediction</span></li>
+        <li><span class="n">52</span><span>Iris Flower Classifier</span></li>
+        <li><span class="n">53</span><span>Student Score Prediction</span></li>
+        <li><span class="n">54</span><span>Customer Groups with K-Means</span></li>
+        <li><span class="n">55</span><span>Tiny Spam Detector</span></li>
+        <li><span class="n">56</span><span>Meet One Neuron</span></li>
+        <li><span class="n">57</span><span>Perceptron AND Gate</span></li>
+        <li><span class="n">58</span><span>Solve XOR with a Neural Network</span></li>
+        <li><span class="n">59</span><span>Handwritten Digit MLP</span></li>
+        <li><span class="n">60</span><span>Activation Function Lab</span></li>
+        <li><span class="n">61</span><span>First CNN: Digit Recognition</span></li>
+        <li><span class="n">62</span><span>Toy Image Classifier</span></li>
+        <li><span class="n">63</span><span>Transfer Learning Demo</span></li>
+        <li><span class="n">64</span><span>Denoising Autoencoder</span></li>
+        <li><span class="n">65</span><span>Image Augmentation Playground</span></li>
+        <li><span class="n">66</span><span>Clean and Tokenize Text</span></li>
+        <li><span class="n">67</span><span>Word Frequency Counter</span></li>
+        <li><span class="n">68</span><span>Positive or Negative Sentiment</span></li>
+        <li><span class="n">69</span><span>News Topic Classifier</span></li>
+        <li><span class="n">70</span><span>Find Names, Places and Dates</span></li>
+        <li><span class="n">71</span><span>Your First LLM API Call (optional)</span></li>
+        <li><span class="n">72</span><span>Build Your First Chatbot</span></li>
+        <li><span class="n">73</span><span>Ask Questions About Your Text</span></li>
+        <li><span class="n">74</span><span>Simple Text Summarizer</span></li>
+        <li><span class="n">75</span><span>Mini RAG: Ask Your Notes</span></li>
+      </ol>
+      <a class="open" href="https://srinipusuluri.github.io/ai-ml-llm-projects-basics/">Open the AI, ML &amp; LLM Basics portal →</a>
+    </details>
+    <details open>
+      <summary><span>Step 4 · 🤖 Claude Basics</span><span class="count">Projects 76–100</span></summary>
+      <ol>
+        <li><span class="n">76</span><span>Python Study Buddy<small>Claude Chat</small></span></li>
+        <li><span class="n">77</span><span>Prompt-to-Python Calculator<small>Claude Chat</small></span></li>
+        <li><span class="n">78</span><span>AI Flashcard Maker<small>Claude Chat</small></span></li>
+        <li><span class="n">79</span><span>Story-to-Code Adventure<small>Claude Chat</small></span></li>
+        <li><span class="n">80</span><span>CSV Data Explainer<small>Claude Chat</small></span></li>
+        <li><span class="n">81</span><span>Number Guessing Game<small>Claude Code</small></span></li>
+        <li><span class="n">82</span><span>To-Do List in Python<small>Claude Code</small></span></li>
+        <li><span class="n">83</span><span>Student Grade Analyzer<small>Claude Code</small></span></li>
+        <li><span class="n">84</span><span>Weather Data Reporter<small>Claude Code</small></span></li>
+        <li><span class="n">85</span><span>Python Quiz App with Tests<small>Claude Code</small></span></li>
+        <li><span class="n">86</span><span>Interactive Flashcard Deck<small>Artifacts</small></span></li>
+        <li><span class="n">87</span><span>Mini Math Practice App<small>Artifacts</small></span></li>
+        <li><span class="n">88</span><span>Unit Converter<small>Artifacts</small></span></li>
+        <li><span class="n">89</span><span>Personal Study Planner<small>Artifacts</small></span></li>
+        <li><span class="n">90</span><span>Simple Data Chart Explorer<small>Artifacts</small></span></li>
+        <li><span class="n">91</span><span>Daily Python Challenge<small>Scheduled Tasks</small></span></li>
+        <li><span class="n">92</span><span>Weekly Coding Review<small>Scheduled Tasks</small></span></li>
+        <li><span class="n">93</span><span>Daily AI Vocabulary<small>Scheduled Tasks</small></span></li>
+        <li><span class="n">94</span><span>Monthly Project Showcase Prep<small>Scheduled Tasks</small></span></li>
+        <li><span class="n">95</span><span>Weekly Study Plan Generator<small>Scheduled Tasks</small></span></li>
+        <li><span class="n">96</span><span>Python Learning Workspace<small>Projects</small></span></li>
+        <li><span class="n">97</span><span>Mini Project Portfolio<small>Projects</small></span></li>
+        <li><span class="n">98</span><span>Connected Notes Research Helper<small>Plugins</small></span></li>
+        <li><span class="n">99</span><span>Python Project Resource Finder<small>Plugins</small></span></li>
+        <li><span class="n">100</span><span>Python Project Poster<small>Design</small></span></li>
+      </ol>
+      <a class="open" href="https://srinipusuluri.github.io/ai-claude-projects-basics/">Open the Claude Basics portal →</a>
+    </details>
+  </div>
+  <p class="empty" id="pempty" hidden>No projects match your search.</p>
+
   <footer>
     <span>Created by <b>Srini Pusuluri</b> for AI Sunday</span>
     <span><a href="https://github.com/srinipusuluri">GitHub</a> · <a href="https://www.linkedin.com/in/pusulurisrinivasa">LinkedIn</a></span>
   </footer>
 </div>
 <script>
+  const q=document.getElementById('psearch');
+  q.addEventListener('input',()=>{const t=q.value.trim().toLowerCase();let any=false;
+    document.querySelectorAll('#plist details').forEach(d=>{let c=0;
+      d.querySelectorAll('li').forEach(li=>{const m=!t||li.textContent.toLowerCase().includes(t);li.hidden=!m;if(m)c++;});
+      d.hidden=c===0;if(t&&c)d.open=true;if(c)any=true;});
+    document.getElementById('pempty').hidden=any;});
   const root=document.documentElement;
   const btn=document.getElementById('theme');
   let saved=null;
